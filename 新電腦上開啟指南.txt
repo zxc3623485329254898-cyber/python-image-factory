@@ -1,0 +1,7 @@
+複製整個資料夾。
+
+確保那台電腦有安裝 Python。
+
+開啟終端機執行 venv\Scripts\activate。
+
+輸入 python generator.py 啟動生產線，再執行 python f2.py 處理圖片。
